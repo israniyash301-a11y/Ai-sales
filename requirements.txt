@@ -1,0 +1,5 @@
+pandas
+matplotlib
+# Optional — only needed if you want live AI-generated summaries:
+anthropic
+openai
