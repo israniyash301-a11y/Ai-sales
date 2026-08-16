@@ -6,7 +6,7 @@ Turns raw KPI numbers into a short, plain-English executive summary.
 If an ANTHROPIC_API_KEY (or OPENAI_API_KEY) environment variable is present,
 it calls that provider's API to generate a natural-language summary.
 If no key is available, it falls back to a rule-based summary generator
-so the report can still be produced end-to-end without external calls.
+so the report can can still be produced end-to-end without external calls.
 """
 
 import os
